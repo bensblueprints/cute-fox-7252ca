@@ -1,0 +1,1 @@
+{"id":"/assets/index-bw5awskt.js","path":"/assets/index-bw5awskt.js","sha":"74f94b5302ef8e2fc2d96f8ba601b849e688902f","mime_type":"application/javascript","size":1049270,"site_id":"88a76a74-8ad1-40df-8dc5-2df5b09cadb4","deploy_id":"68258c425825ef2a0914a7f0"}
